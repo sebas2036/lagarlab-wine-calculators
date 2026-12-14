@@ -1,0 +1,18 @@
+{
+  "name": "lagarlab-wine-calculators",
+  "version": "1.0.0",
+  "description": "Winemaking formulas with zero dependencies: molecular SO₂ and metabisulfite dose from pH, Brix ↔ specific gravity, and wine alcohol (ABV). The same formulas as the free calculators at lagarlab.com.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["wine", "winemaking", "enology", "oenology", "so2", "sulfite", "metabisulfite", "brix", "specific-gravity", "abv", "alcohol", "calculator", "homebrew", "viticulture"],
+  "homepage": "https://lagarlab.com/calculadora-so2/en/",
+  "repository": { "type": "git", "url": "git+https://github.com/sebas2036/lagarlab-wine-calculators.git" },
+  "bugs": { "url": "https://github.com/sebas2036/lagarlab-wine-calculators/issues" },
+  "author": "Sebastian Jasinsky (LagarLab) (https://lagarlab.com)",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
