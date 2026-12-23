@@ -11,16 +11,12 @@ Also in [Spanish](https://lagarlab.com/calculadora-so2/), [French](https://lagar
 
 ## Install
 
-```bash
-npm install lagarlab-wine-calculators
-```
-
-Or copy `index.js`: it is a single ES module.
+Copy `index.js` into your project: it is a single ES module.
 
 ## Usage
 
 ```js
-import { so2Molecular, freeSO2Needed, metabisulfiteDose, brixToSg, abvStandard, abvAlternate } from 'lagarlab-wine-calculators';
+import { so2Molecular, freeSO2Needed, metabisulfiteDose, brixToSg, abvStandard, abvAlternate } from './index.js';
 
 so2Molecular(10, 3.45);        // 0.22 mg/L: 10 ppm free SO₂ barely protects a wine at pH 3.45
 freeSO2Needed(0.8, 3.45);      // 35.7 mg/L free SO₂ for 0.8 mg/L molecular
